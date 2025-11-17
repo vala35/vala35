@@ -33,7 +33,7 @@ Computer Science student at Concordia University (grad 2026) with interest in ba
 - Networking, edge computing, and security-conscious development  
 - IoT integrations, embedded prototypes, and smart-home systems
 
-## Ongoing Projects
+## Ongoing Personal Projects
 - **NetScoop** : Network monitoring platform with a custom backend, discovery agent, and web dashboard.  
 - **Dommio** : Smart-MDU platform integrating hardware, automation, and tenant/owner-manager/super interfaces.  
 - **Obsero** : Local AI video analysis for privacy-first home security.
