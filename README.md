@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-Computer Science student at Concordia University (grad 2026) with interest in backend systems, automation, and privacy-focused technology.
+Computer Science student at Concordia University (grad 2026) with interest in backend software systems, networking, automation, and privacy-focused technology.
 
 ## Technical Focus
 ![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat&logo=node.js)
